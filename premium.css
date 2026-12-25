@@ -1,0 +1,49 @@
+/* Premium dark composition, fluid sizing and high-contrast text. */
+:root{color-scheme:dark;--ink:#edf5f1;--muted:#aab9b3;--paper:#101613;--white:#161e1a;--line:#293a31;--accent:#a4f3d4;--dark:#0a100d}
+body{background:var(--paper)}
+.nav{background:rgba(10,16,13,.96);border-color:#26372d}
+.brand .mark{border-color:#526b5f;background:#16271e;color:#a4f3d4}
+.hero{position:relative;background:radial-gradient(ellipse at 77% 25%,#22392c 0,transparent 54%),linear-gradient(130deg,#0a100d,#101b15 70%,#0e1711)}
+.hero:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.15;background-image:linear-gradient(#a0c5ad25 1px,transparent 1px),linear-gradient(90deg,#a0c5ad25 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(90deg,transparent,black)}
+.hero-inner{position:relative;isolation:isolate;padding-block:clamp(4rem,9vw,8.5rem)}
+.hero .label,.contact .label{color:#a4f3d4}
+.hero h1{font-size:clamp(3.55rem,7.4vw,7.15rem);text-shadow:0 8px 40px #0006}
+.hero h1 span{background:linear-gradient(100deg,#adf3d5,#fff 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lede{color:#c7d5ce}
+.primary{border-radius:.6rem;background:linear-gradient(135deg,#b8f8d4,#81dfbb);border-color:#a0e4c3;color:#0b1a12;box-shadow:0 8px 24px #55c39c25}
+.secondary{border-color:#608171;border-radius:.6rem;background:#e3fff00a}
+.btn:hover{transform:translateY(-2px)}
+.diagram{position:relative;background:linear-gradient(145deg,#172a21,#0c1610 65%);border:1px solid #526b5c;border-radius:1.2rem;box-shadow:0 25px 70px #0009,inset 0 1px 0 #e6fff214;padding:1.2rem;overflow:hidden}
+.diagram:after{content:"";pointer-events:none;position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 35px #a8ffcf0a}
+.diagram-head{position:relative;font-size:.79rem;letter-spacing:.13em;color:#bdd2c6;border-bottom:1px solid #30473b;padding-bottom:.75rem}
+.scene{position:relative;isolation:isolate;min-height:clamp(250px,35vw,360px);width:100%;aspect-ratio:1.15/1;margin:.75rem 0;background:radial-gradient(ellipse at 50% 60%,#447d5e21,transparent 70%);overflow:hidden;border-radius:.6rem}
+.scene svg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.scene canvas{display:none;width:100%;height:100%;position:absolute;inset:0;touch-action:pan-y}
+.scene.is-ready canvas{display:block}
+.scene.is-ready svg{visibility:hidden}
+.diagram-foot{border-color:#344c3e;align-items:flex-start;color:#b3cfc0;font-size:.82rem}
+.scene-status{color:#a4f3d4;font-weight:750}
+.sectionhead .label,.aboutgrid .label{color:#8ec8ad}
+.project{background:linear-gradient(140deg,#1a271e,#141d17);border-color:#34483a;border-radius:1rem;box-shadow:0 12px 38px #050c0840;transition:transform .25s,border-color .25s}
+.project:hover{transform:translateY(-4px);border-color:#7eb69c}
+.project-body{padding:clamp(1.5rem,3.4vw,2.65rem)}
+.category{color:#a3d8bd}
+.project h3{color:#f0f8f2}
+.project p,.sectionhead p,.aboutgrid p{color:#b6c7bc}
+.visual{background:radial-gradient(ellipse,#405849,#223329);border-bottom:1px solid #3a5544}
+.feature .visual{background:radial-gradient(ellipse at 50% 50%,#385748,#203128);border-bottom:0}
+.visual svg{filter:drop-shadow(0 15px 22px #0006);transform:perspective(900px) rotateX(6deg) rotateY(-7deg);transition:transform .35s}
+.project:hover .visual svg{transform:perspective(900px) rotateX(0) rotateY(0) translateY(-3px)}
+.tags li{background:#25382b;border-color:#405647;color:#c3e7d0;border-radius:10rem}
+.project a{color:#a4f3d4}
+.project a:hover{color:#fff}.textlink{color:#a3d8bd}
+.about{background:linear-gradient(130deg,#16231b,#101914);border-color:#294035}
+.education{background:#203428;border-color:#9cedc5}
+.education h3,.skill h3{color:#eff8f2}
+.skill{border-color:#314539}
+.contact{background:radial-gradient(ellipse at right,#233e2e,transparent 70%),#0a100d}
+.foot{background:#0a100d;color:#9eb8a8}
+.skip{background:#fff;color:#0b1911}
+@media(max-width:790px){.hero-inner{padding-block:3.4rem}.scene{min-height:280px}.feature .visual{border-bottom:1px solid #3a5544}}
+@media(max-width:510px){.hero h1{font-size:clamp(2.9rem,13vw,4.3rem)}.diagram{padding:1rem}.scene{min-height:225px}.project-body{padding:1.3rem}}
+@media(prefers-reduced-motion:reduce){.project,.visual svg,.btn{transition:none}.project:hover,.project:hover .visual svg,.btn:hover{transform:none}}
